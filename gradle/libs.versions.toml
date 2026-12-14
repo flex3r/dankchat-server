@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.4.21"
-quarkus = "4.0.1"
+quarkus = "4.0.2"
 spotless = "8.12.0"
 ktlint = "1.8.0"
 detekt = "2.0.0-alpha.6"
